@@ -1,21 +1,20 @@
-# Playwright Automation Tasks
+# playwrightHclDay2
+
+This repository contains Day 2 Playwright automation tasks for checkbox, page actions, locator practice, and advanced locator scenarios.
 
 ## Folder Structure
 
 ```
-PlaywrightTasks/
-├── playwright.config.js
+Playwright/Day2-TS/
+├── .gitignore
 ├── package.json
+├── playwright.config.js
 ├── README.md
 └── tests/
-    ├── task1-locators/
-    │   └── locators.spec.js           ← Task 1: All 7 Locator Strategies
-    ├── task2-unique-locators/
-    │   └── checkbox-locators.spec.js  ← Task 2: Unique Locators (Checkbox page)
-    ├── part2-page-actions/
-    │   └── page-actions.spec.js       ← Part 2: Text Box, Checkbox, Radio, Buttons
-    └── part3-advanced/
-        └── advanced-locators.spec.js  ← Part 3: Add/Remove, Checkboxes, Dropdown
+    ├── locators.spec.js
+    ├── checkbox-locators.spec.js
+    ├── page-actions.spec.js
+    └── advanced-locators.spec.js
 ```
 
 ---
@@ -23,7 +22,7 @@ PlaywrightTasks/
 ## Setup
 
 ```bash
-cd PlaywrightTasks
+cd Playwright/Day2-TS
 npm install
 npx playwright install
 ```
@@ -56,15 +55,15 @@ npm run report
 
 ## Locator Strategies Used (Task 1)
 
-| Strategy         | Example Used                              |
-|------------------|-------------------------------------------|
-| getByRole()      | Submit button                             |
-| getByLabel()     | Full Name input                           |
-| getByPlaceholder()| Email input                              |
-| getByText()      | "Text Box" heading                        |
-| locator()        | Current Address (#currentAddress)         |
-| CSS Selector     | textarea#permanentAddress                 |
-| XPath            | //input[@id="userName"]                   |
+| Strategy          | Example Used                              |
+|-------------------|-------------------------------------------|
+| getByRole()       | Submit button                             |
+| getByLabel()      | Full Name input                           |
+| getByPlaceholder()| Email input                               |
+| getByText()       | "Text Box" heading                       |
+| locator()         | Current Address (#currentAddress)         |
+| CSS Selector      | textarea#permanentAddress                 |
+| XPath             | //input[@id="userName"]                 |
 
 ---
 
@@ -72,5 +71,9 @@ npm run report
 
 - https://demoqa.com/text-box
 - https://demoqa.com/checkbox
-- https://demoqa.com
-- https://the-internet.herokuapp.com/
+- https://demoqa.com/radio-button
+- https://demoqa.com/buttons
+- https://the-internet.herokuapp.com/add_remove_elements/
+- https://the-internet.herokuapp.com/checkboxes
+- https://the-internet.herokuapp.com/dropdown
+
