@@ -1,0 +1,16 @@
+{
+  "name": "playwright-tasks",
+  "version": "1.0.0",
+  "description": "Playwright Automation Tasks",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:task1": "npx playwright test locators.spec.js",
+    "test:task2": "npx playwright test checkbox-locators.spec.js",
+    "test:part2": "npx playwright test page-actions.spec.js",
+    "test:part3": "npx playwright test advanced-locators.spec.js",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0"
+  }
+}
